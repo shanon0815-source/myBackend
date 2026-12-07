@@ -1,7 +1,11 @@
 from fastapi import FastAPI
 
 
-app = FastAPI(title="workspace1")
+app = FastAPI(
+    title="myBackend",
+    description="myBackend API service",
+    version="0.1.1",
+)
 
 
 @app.get("/")
