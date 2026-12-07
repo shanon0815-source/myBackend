@@ -1,0 +1,29 @@
+[project]
+name = "workspace1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "bs4>=0.0.2",
+    "google-genai>=3.4.0",
+    "kiwipiepy>=0.24.1",
+    "nbformat>=5.11.1",
+    "openai>=3.50.0",
+    "openpyxl>=3.1.5",
+    "pillow>=13.0.0",
+    "pydantic>=2.14.3",
+    "python-dotenv>=1.2.4",
+    "qrcode>=8.2",
+    "requests>=2.34.2",
+    "wikipedia-api>=0.16.0",
+]
+
+[project.scripts]
+workspace1 = "workspace1:main"
+
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
