@@ -1,4 +1,5 @@
 from fastapi import FastAPI
+from fastapi.responses import PlainTextResponse
 
 
 app = FastAPI(
@@ -8,9 +9,9 @@ app = FastAPI(
 )
 
 
-@app.get("/")
-def status() -> dict[str, str]:
-    return {"status": "ok"}
+@app.get("/", response_class=PlainTextResponse)
+def home() -> str:
+    return "hello"
 
 
 @app.get("/health")
